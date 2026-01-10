@@ -6,7 +6,7 @@
     "@rss-proxy/core": "file:../core",
     "body-parser": "^1.18.3",
     "cors": "^2.8.5",
-    "dompurify": "^2.2.6",
+    "dompurify": "^3.3.1",
     "express": "^4.16.3",
     "feed": "^4.2.1",
     "helmet": "^4.3.1",
